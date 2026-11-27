@@ -1,12 +1,12 @@
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Contact | Coffee House</title>
+    <title>Contato | Coffee House</title>
 
     <link rel="stylesheet" href="style-contact.css">
     <script src="script.js" defer></script>
@@ -19,18 +19,21 @@
 
 <body>
 
-    <!-- HEADER -->
+    <!-- CABEÇALHO -->
 
     <header>
 
         <div class="logo">Coffee House.</div>
 
         <nav>
-            <a href="index-en.html">Home</a>
-            <a href="about-en.html">About Us</a>
-            <a href="menu-en.html">Menu</a>
-            <a href="contact-en.html" class="ativo">Contact</a>
+            <a href="index.html">Início</a>
+            <a href="about.html">Sobre nós</a>
+            <a href="menu.html">Cardápio</a>
+            <a href="contact.html" class="ativo">Contato</a>
         </nav>
+        <button id="themeToggle" type="button">
+    🌙 Modo escuro
+</button>
 
     </header>
 
@@ -38,129 +41,129 @@
 
     <section class="contato-banner">
 
-        <span>We're here for you</span>
+        <span>Estamos aqui para você</span>
 
-        <h1>Let's Talk!</h1>
+        <h1>Vamos conversar?</h1>
 
         <p>
-            Questions, suggestions, or simply a desire to talk about coffee?
-            We'd love to hear from you.
+            Dúvidas, sugestões ou apenas vontade de falar sobre café?
+            Será um prazer receber sua mensagem.
         </p>
 
     </section>
 
-    <!-- CONTACT -->
+    <!-- CONTATO -->
 
     <section class="contato-container">
 
         <div class="contato-informacoes">
 
-            <span class="etiqueta">Get in Touch</span>
+            <span class="etiqueta">Entre em contato</span>
 
-            <h2>We'd love to hear from you.</h2>
+            <h2>Adoraríamos ouvir você.</h2>
 
             <p>
-                Our goal is to provide special experiences.
-                Get in touch and talk to our team.
+                Nosso objetivo é proporcionar experiências especiais.
+                Entre em contato e fale com nossa equipe.
             </p>
 
             <div class="informacao">
 
-                <h3>📍 Address</h3>
-                <p>123 Flowers Street - Downtown</p>
+                <h3>📍 Endereço</h3>
+                <p>Rua das Flores, 123 - Centro</p>
 
             </div>
 
             <div class="informacao">
 
-                <h3>✉️ Email</h3>
-                <p>contact@coffeehouse.com</p>
+                <h3>✉️ E-mail</h3>
+                <p>contato@coffeehouse.com.br</p>
 
             </div>
 
             <div class="informacao">
 
-                <h3>📞 Phone</h3>
-                <p>+55 (11) 99999-9999</p>
+                <h3>📞 Telefone</h3>
+                <p>(11) 99999-9999</p>
 
             </div>
 
             <div class="informacao">
 
-                <h3>🕒 Opening Hours</h3>
-                <p>Monday to Saturday: 8 AM to 8 PM</p>
+                <h3>🕒 Funcionamento</h3>
+                <p>Segunda a sábado: 08h às 20h</p>
 
             </div>
 
         </div>
 
-        <!-- CONTACT FORM -->
+        <!-- FORMULÁRIO -->
 
         <div class="formulario">
 
-            <h2>Send Us a Message</h2>
+            <h2>Envie sua mensagem</h2>
 
             <form id="formContato">
 
-                <label for="nome">Your Name</label>
+                <label for="nome">Seu nome</label>
                 <input
                     type="text"
                     id="nome"
                     name="nome"
-                    placeholder="Enter your name"
+                    placeholder="Digite seu nome"
                     required
                 >
 
-                <label for="email">Your Email</label>
+                <label for="email">Seu e-mail</label>
                 <input
                     type="email"
                     id="email"
                     name="email"
-                    placeholder="Enter your email"
+                    placeholder="Digite seu e-mail"
                     required
                 >
 
-                <label for="assunto">Subject</label>
+                <label for="assunto">Assunto</label>
 
                 <select id="assunto" name="assunto" required>
 
                     <option value="" disabled selected>
-                        Select a subject
+                        Selecione o assunto
                     </option>
 
-                    <option value="menu">
-                        Menu Inquiries
+                    <option value="cardapio">
+                        Dúvidas sobre o cardápio
                     </option>
 
-                    <option value="orders">
-                        Orders
+                    <option value="pedidos">
+                        Pedidos
                     </option>
 
-                    <option value="suggestions">
-                        Suggestions
+                    <option value="sugestoes">
+                        Sugestões
                     </option>
 
-                    <option value="events">
-                        Reservations and Events
+                    <option value="eventos">
+                        Reservas e eventos
                     </option>
 
-                    <option value="other">
-                        Other
+                    <option value="outros">
+                        Outros
                     </option>
 
                 </select>
 
-                <label for="mensagem">Your Message</label>
+                <label for="mensagem">Sua mensagem</label>
 
                 <textarea
                     id="mensagem"
                     name="mensagem"
                     rows="5"
-                    placeholder="Write your message..."
+                    placeholder="Escreva sua mensagem..."
                     required
                 ></textarea>
 
-                <button type="submit">Send Message</button>
+                <button type="submit">Enviar mensagem</button>
 
                 <p id="resposta"></p>
 
@@ -170,28 +173,28 @@
 
     </section>
 
-    <!-- FINAL QUOTE -->
+    <!-- FRASE FINAL -->
 
     <section class="frase-contato">
 
         <h2>
-            "A good coffee brings people together.
-            A good conversation creates memories."
+            "Um bom café aproxima pessoas.
+            Uma boa conversa cria momentos."
         </h2>
 
         <span>Coffee House.</span>
 
     </section>
 
-    <!-- FOOTER -->
+    <!-- RODAPÉ -->
 
     <footer>
 
         <strong>Coffee House.</strong>
 
-        <p>Coffee, quality and good moments.</p>
+        <p>Café, qualidade e bons momentos.</p>
 
-        <p>© 2026 Coffee House. All rights reserved.</p>
+        <p>© 2026 Coffee House. Todos os direitos reservados.</p>
 
     </footer>
 

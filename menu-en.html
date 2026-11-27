@@ -1,14 +1,15 @@
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Our Menu | Coffee House</title>
+    <title>Cardápio | Coffee House</title>
 
     <link rel="stylesheet" href="style-menu.css">
+    <script src="script.js" defer></script>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -18,277 +19,203 @@
 
 <body>
 
-    <!-- HEADER -->
-
     <header>
-
         <div class="logo">Coffee House.</div>
 
         <nav>
-            <a href="index-en.html">Home</a>
-            <a href="about-en.html">About Us</a>
-            <a href="menu-en.html" class="ativo">Menu</a>
-            <a href="contact-en.html">Contact</a>
+            <a href="index.html">Início</a>
+            <a href="about.html">Sobre nós</a>
+            <a href="menu.html" class="ativo">Cardápio</a>
+            <a href="contact.html">Contato</a>
         </nav>
-
-        <div class="idiomas">
-            <a href="menu.html" title="Português">
-                <img src="https://flagcdn.com/w40/br.png" alt="Brazil">
-            </a>
-
-            <a href="menu-en.html" title="English">
-                <img src="https://flagcdn.com/w40/us.png" alt="United States">
-            </a>
-        </div>
-
+        <button id="themeToggle" type="button">
+    🌙 Modo escuro
+</button>
     </header>
 
-    <!-- BANNER -->
-
     <section class="banner">
-
         <div class="banner-conteudo">
-
-            <span class="etiqueta">An experience of flavors</span>
-
-            <h1>Our Menu</h1>
-
+            <span class="etiqueta">Uma experiência de sabores</span>
+            <h1>Nosso Cardápio</h1>
             <p>
-                From the first aroma of coffee to the last bite of dessert,
-                discover flavors specially prepared for you.
+                Do primeiro aroma do café ao último pedaço de sobremesa,
+                descubra sabores preparados especialmente para você.
             </p>
-
         </div>
-
     </section>
-
-    <!-- INTRODUCTION -->
 
     <section class="introducao">
-
-        <span class="etiqueta">Made with care</span>
-
-        <h2 class="titulo">Choose your next favorite.</h2>
-
+        <span class="etiqueta">Feito com carinho</span>
+        <h2 class="titulo">Escolha seu próximo favorito.</h2>
         <p>
-            Drinks and treats to make your moment even better.
+            Bebidas e acompanhamentos para tornar seu momento ainda melhor.
         </p>
-
     </section>
 
-    <!-- COFFEES -->
+    <!-- CAFÉS -->
 
     <section class="categoria">
-
         <div class="categoria-topo">
-            <h2>Specialty Coffees</h2>
-            <span>01 — Coffee</span>
+            <h2>Cafés especiais</h2>
+            <span>01 — Cafés</span>
         </div>
 
         <div class="produtos">
 
             <div class="produto">
-
                 <div class="imagem">
-                    <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=800&q=85" alt="Espresso coffee">
+                    <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=800&q=85" alt="Café espresso">
                 </div>
-
                 <div class="produto-info">
                     <h3>Espresso</h3>
-                    <p>Intense, full-bodied coffee with a distinctive aroma.</p>
-                    <span class="preco">US$ 8.00</span>
+                    <p>Café intenso, encorpado e com aroma marcante.</p>
+                    <span class="preco">R$ 8,00</span>
                 </div>
-
             </div>
 
             <div class="produto">
-
                 <div class="imagem">
                     <img src="https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?auto=format&fit=crop&w=800&q=85" alt="Cappuccino">
                 </div>
-
                 <div class="produto-info">
                     <h3>Cappuccino</h3>
-                    <p>Espresso, steamed milk and creamy foam.</p>
-                    <span class="preco">US$ 14.00</span>
+                    <p>Café espresso, leite vaporizado e espuma cremosa.</p>
+                    <span class="preco">R$ 14,00</span>
                 </div>
-
             </div>
 
             <div class="produto">
-
                 <div class="imagem">
-                    <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=800&q=85" alt="Coffee latte">
+                    <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=800&q=85" alt="Café latte">
                 </div>
-
                 <div class="produto-info">
-                    <h3>Caffè Latte</h3>
-                    <p>A smooth combination of espresso and creamy milk.</p>
-                    <span class="preco">US$ 15.00</span>
+                    <h3>Café Latte</h3>
+                    <p>Uma combinação suave de espresso e leite cremoso.</p>
+                    <span class="preco">R$ 15,00</span>
                 </div>
-
             </div>
 
         </div>
-
     </section>
 
-    <!-- COLD DRINKS -->
+    <!-- BEBIDAS GELADAS -->
 
     <section class="categoria">
-
         <div class="categoria-topo">
-            <h2>Cold Drinks</h2>
-            <span>02 — Cold Drinks</span>
+            <h2>Bebidas geladas</h2>
+            <span>02 — Gelados</span>
         </div>
 
         <div class="produtos">
 
             <div class="produto">
-
                 <div class="imagem">
-                    <img src="https://images.unsplash.com/photo-1643945007749-bd99ea43c047?auto=format&fit=crop&w=800&q=85" alt="Iced coffee">
+                    <img src="https://images.unsplash.com/photo-1643945007749-bd99ea43c047?auto=format&fit=crop&w=800&q=85" alt="Iced Coffee">
                 </div>
-
                 <div class="produto-info">
                     <h3>Iced Coffee</h3>
-                    <p>Refreshing iced coffee, full of flavor.</p>
-                    <span class="preco">US$ 16.00</span>
+                    <p>Café gelado, refrescante e cheio de sabor.</p>
+                    <span class="preco">R$ 16,00</span>
                 </div>
-
             </div>
 
             <div class="produto">
-
                 <div class="imagem">
                     <img src="https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?auto=format&fit=crop&w=800&q=85" alt="Frappuccino">
                 </div>
-
                 <div class="produto-info">
                     <h3>Frappuccino</h3>
-                    <p>A cold, creamy drink with a special coffee touch.</p>
-                    <span class="preco">US$ 19.00</span>
+                    <p>Bebida gelada e cremosa com toque especial de café.</p>
+                    <span class="preco">R$ 19,00</span>
                 </div>
-
             </div>
 
             <div class="produto">
-
                 <div class="imagem">
-                    <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=800&q=85" alt="Iced tea">
+                    <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=800&q=85" alt="Chá gelado">
                 </div>
-
                 <div class="produto-info">
-                    <h3>Iced Tea</h3>
-                    <p>A light and refreshing drink for any occasion.</p>
-                    <span class="preco">US$ 12.00</span>
+                    <h3>Chá Gelado</h3>
+                    <p>Uma bebida leve e refrescante para qualquer momento.</p>
+                    <span class="preco">R$ 12,00</span>
                 </div>
-
             </div>
 
         </div>
-
     </section>
 
-    <!-- DESSERTS -->
+    <!-- DOCES -->
 
     <section class="categoria">
-
         <div class="categoria-topo">
-            <h2>Desserts and Treats</h2>
-            <span>03 — Desserts</span>
+            <h2>Doces e acompanhamentos</h2>
+            <span>03 — Doces</span>
         </div>
 
         <div class="produtos">
 
             <div class="produto">
-
                 <div class="imagem">
                     <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=800&q=85" alt="Croissant">
                 </div>
-
                 <div class="produto-info">
                     <h3>Croissant</h3>
-                    <p>Light and crispy puff pastry.</p>
-                    <span class="preco">US$ 12.00</span>
+                    <p>Massa folhada, leve e crocante.</p>
+                    <span class="preco">R$ 12,00</span>
                 </div>
-
             </div>
 
             <div class="produto">
-
                 <div class="imagem">
-                    <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=800&q=85" alt="Chocolate brownie">
+                    <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=800&q=85" alt="Brownie de chocolate">
                 </div>
-
                 <div class="produto-info">
                     <h3>Brownie</h3>
-                    <p>Chocolate cake with a soft texture and rich flavor.</p>
-                    <span class="preco">US$ 13.00</span>
+                    <p>Bolo de chocolate com textura macia e sabor intenso.</p>
+                    <span class="preco">R$ 13,00</span>
                 </div>
-
             </div>
 
             <div class="produto">
-
                 <div class="imagem">
-                    <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=800&q=85" alt="Cheesecake">
+                    <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=800&q=85" alt="Sobremesa com frutas">
                 </div>
-
                 <div class="produto-info">
                     <h3>Cheesecake</h3>
-                    <p>A creamy dessert with a special blend of flavors.</p>
-                    <span class="preco">US$ 17.00</span>
+                    <p>Sobremesa cremosa com uma combinação especial de sabores.</p>
+                    <span class="preco">R$ 17,00</span>
                 </div>
-
             </div>
 
         </div>
-
     </section>
 
-    <!-- HIGHLIGHT -->
+    <!-- DESTAQUE -->
 
     <section class="destaque">
-
         <span class="etiqueta">Coffee House</span>
-
-        <h2>A good coffee can change your day.</h2>
-
-        <p>
-            Choose your favorite and enjoy every moment.
-        </p>
-
+        <h2>Um bom café muda o seu dia.</h2>
+        <p>Escolha seu favorito e aproveite cada momento.</p>
     </section>
 
-    <!-- CONTACT INVITATION -->
+    <!-- CONVITE -->
 
     <section class="convite">
-
-        <h2>Did you like our menu?</h2>
-
+        <h2>Gostou do nosso cardápio?</h2>
         <p>
-            Get in touch with us and become part of the Coffee House experience.
+            Entre em contato conosco e faça parte da experiência Coffee House.
         </p>
-
-        <a href="contact-en.html" class="botao-convite">
-            Get in Touch
+        <a href="contact.html" class="botao-convite">
+            Entre em contato
         </a>
-
     </section>
 
-    <!-- FOOTER -->
+    <!-- RODAPÉ -->
 
     <footer>
-
         <strong>Coffee House.</strong>
-
-        <p>Coffee, quality and good moments.</p>
-
-        <p>
-            © 2026 Coffee House. All rights reserved.
-        </p>
-
+        <p>Café, qualidade e bons momentos.</p>
+        <p>© 2026 Coffee House. Todos os direitos reservados.</p>
     </footer>
 
 </body>
