@@ -361,3 +361,35 @@ img {
 html, body {
     overflow-x: hidden;
 }
+/* POSICIONAMENTO DAS BANDEIRAS */
+
+.idiomas {
+    position: fixed;
+    top: 25px;
+    left: 15px;
+    right: auto;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    z-index: 9999;
+    background: transparent;
+    border: none;
+    padding: 0;
+    margin: 0;
+}
+
+.idiomas a,
+.idiomas a:hover {
+    display: flex;
+    transform: none !important;
+    transition: none !important;
+    animation: none !important;
+}
+
+.idiomas img {
+    width: 30px;
+    height: 20px;
+    object-fit: cover;
+    display: block;
+    transform: none !important;
+}

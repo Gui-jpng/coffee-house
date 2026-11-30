@@ -10,7 +10,8 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <script src="script.js"></script>
+    <link rel="stylesheet" href="style-about.css">
+<script src="script.js" defer></script>
 
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
 
@@ -61,6 +62,7 @@
         nav a:hover {
             color: #c69b6d;
         }
+       
 
         /* LANGUAGE SELECTOR */
 
@@ -298,6 +300,62 @@
                 font-size: 28px;
             }
         }
+        /* CORREÇÃO DAS BANDEIRAS */
+
+.idiomas {
+    position: static;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: transparent;
+    border: none;
+    padding: 0;
+    margin: 0;
+    flex-shrink: 0;
+}
+
+.idiomas a,
+.idiomas a:hover {
+    transform: none !important;
+    transition: none !important;
+    animation: none !important;
+}
+
+.idiomas img {
+    width: 30px;
+    height: 20px;
+    object-fit: cover;
+}
+
+/* BOTÃO MODO ESCURO */
+
+#themeToggle {
+    background-color: #c69b6d;
+    color: #211711;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+/* MODO ESCURO */
+
+body.dark-mode {
+    background-color: #121212;
+    color: #ffffff;
+}
+
+body.dark-mode .valores,
+body.dark-mode .convite,
+body.dark-mode .valor {
+    background-color: #242424;
+    color: #ffffff;
+}
+
+body.dark-mode p {
+    color: #dddddd;
+}
     </style>
 </head>
 
@@ -307,28 +365,30 @@
 
     <header>
 
-        <div class="logo">Coffee House.</div>
+    <div class="idiomas">
+        <a href="about.html" title="Português">
+            <img src="https://flagcdn.com/w40/br.png" alt="Brazil">
+        </a>
 
-        <nav>
-    <a href="index-en.html">Home</a>
-    <a href="about-en.html">About Us</a>
-    <a href="menu-en.html" class="ativo">Menu</a>
-    <a href="contact-en.html">Contact</a>
-</nav>
-        <div class="idiomas">
+        <a href="about-en.html" title="English">
+            <img src="https://flagcdn.com/w40/us.png" alt="United States">
+        </a>
+    </div>
 
-            <a href="about.html" title="Português">
-                <img src="https://flagcdn.com/w40/br.png" alt="Brazil">
-            </a>
+    <div class="logo">Coffee House.</div>
 
-            <a href="about-en.html" title="English">
-                <img src="https://flagcdn.com/w40/us.png" alt="United States">
-            </a>
+    <nav>
+        <a href="index-en.html">Home</a>
+        <a href="about-en.html" class="ativo">About Us</a>
+        <a href="menu-en.html">Menu</a>
+        <a href="contact-en.html">Contact</a>
+    </nav>
 
-        </div>
+    <button id="themeToggle" type="button">
+        🌙 Dark Mode
+    </button>
 
-    </header>
-
+</header>
     <!-- PAGE TITLE -->
 
     <section class="titulo-pagina">
