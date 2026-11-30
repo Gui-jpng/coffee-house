@@ -381,7 +381,17 @@ body.dark-mode .sobre-conteudo p {
 #themeToggle:hover {
     background-color: #e0bd94;
 }
+/* ESTABILIZAÇÃO DAS IMAGENS */
 
-       
+img {
+    max-width: 100%;
+    display: block;
+    animation: none !important;
+    transition: none !important;
+    transform: none !important;
+}
 
-
+html, body {
+    overflow-x: hidden;
+}
+/* ESTABILIZAÇÃO DAS IMAGENS */

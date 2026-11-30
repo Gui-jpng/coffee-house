@@ -78,3 +78,27 @@ if (botaoTema) {
         localStorage.setItem("tema", modoEscuroAtivo ? "escuro" : "claro");
     });
 }
+// CONTROLE DE IDIOMA
+
+const paginas = {
+    "index.html": "index-en.html",
+    "about.html": "about-en.html",
+    "menu.html": "menu-en.html",
+    "contact.html": "contact-en.html"
+};
+
+const idiomaAtual = document.documentElement.lang === "en"
+    ? "en"
+    : "pt-BR";
+
+localStorage.setItem("idioma", idiomaAtual);
+
+document.querySelectorAll("nav a").forEach(link => {
+
+    const destino = link.getAttribute("href");
+
+    if (idiomaAtual === "en" && paginas[destino]) {
+        link.setAttribute("href", paginas[destino]);
+    }
+
+});

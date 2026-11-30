@@ -350,3 +350,16 @@ body.dark-mode p {
     cursor: pointer;
     font-weight: bold;
 }
+/* ESTABILIZAÇÃO DAS IMAGENS */
+
+img {
+    max-width: 100%;
+    display: block;
+    animation: none !important;
+    transition: none !important;
+    transform: none !important;
+}
+
+html, body {
+    overflow-x: hidden;
+}
