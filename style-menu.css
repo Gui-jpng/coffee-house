@@ -275,11 +275,6 @@
                 gap: 10px;
             }
         }
-        /* CONVITE PARA CONTATO */
-
-
-/* CONVITE PARA CONTATO */
-
 
 /* CONVITE PARA CONTATO */
 
@@ -394,4 +389,43 @@ html, body {
     object-fit: cover;
     display: block;
     transform: none !important;
+}
+/* CORREÇÃO DAS BANDEIRAS */
+
+.idiomas {
+    position: static;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: transparent;
+    border: none;
+    padding: 0;
+    margin: 0;
+    flex-shrink: 0;
+}
+
+.idiomas a,
+.idiomas a:hover {
+    transform: none !important;
+    transition: none !important;
+    animation: none !important;
+}
+
+.idiomas img {
+    width: 30px;
+    height: 20px;
+    object-fit: cover;
+    display: block;
+}
+
+/* BOTÃO MODO ESCURO */
+
+#themeToggle {
+    background-color: #c69b6d;
+    color: #211711;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-weight: 600;
 }
